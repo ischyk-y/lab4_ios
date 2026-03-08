@@ -1,13 +1,13 @@
 //
-//  lab6_mobile_appUITests.swift
-//  lab6_mobile_appUITests
+//  lab4_mobile_appUITests.swift
+//  lab4_mobile_appUITests
 //
 //  Created by User on 08.03.2026.
 //
 
 import XCTest
 
-final class lab6_mobile_appUITests: XCTestCase {
+final class lab4_mobile_appUITests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.
